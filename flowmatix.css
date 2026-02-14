@@ -62,7 +62,7 @@
     display:inline-flex; align-items:center; gap:10px; padding:10px 16px; border-radius:999px;
     background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08);
     color:rgba(220,230,255,0.75); font-size:13px; letter-spacing:0.08em; font-weight:600;
-    text-transform:uppercase; backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); margin-bottom:22px;
+    text-transform:uppercase; backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); margin-bottom:40px;
   }
   .fx-dot{
     width:8px;height:8px;border-radius:50%; background:radial-gradient(circle,#9fe8ff 0%,#4cc9ff 40%,rgba(76,201,255,0.15) 70%,transparent 100%);
