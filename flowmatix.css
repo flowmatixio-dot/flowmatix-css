@@ -1,4 +1,3 @@
-<style>
   :root{
     --bg0:#050711;--bg1:#070a16;--stroke:rgba(255,255,255,.09);--text:rgba(238,244,255,.95);
     --muted:rgba(178,190,214,.80);--a1:#42d9ff;--a2:#2f7bff;--a3:#8b5cf6;
@@ -654,6 +653,3 @@
 #faq.section.slim{ padding-bottom: 40px !important; }
 #faq.section + section.section{ padding-top: 44px !important; padding-bottom: 64px !important; }
 #faq.section + section.section .cta{ margin-top: 0 !important; }
-
-
-</style>
